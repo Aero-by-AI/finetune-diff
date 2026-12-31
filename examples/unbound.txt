@@ -1,0 +1,41 @@
+nokeepai/Qwen4-35B-A3B-Unbound  (0da84d87)
+against its base Qwen/Qwen4-35B-A3B  (c93e56b8)
+
+331 of 1466 tensors changed, 1010 are proven identical, 125 showed no difference but were not read in full.
+
+CHANGED  (how much the numbers moved, relative to their size: the middle tensor, and the range over the places read)
+  lm_head                                                                                              1 of 1    28.53% (11.89% to 41.98%)  output: scores for the next word
+  linear_attn.in_proj_qkv      layers 0-2, 4-6, 8-10, 12-14, 16-18, 20-22, 24-26, 28-30, 32-34, 36-38  30 of 30  0.33% (0.29% to 0.59%)     linear attention: running memory
+  linear_attn.in_proj_z        layers 0-2, 4-6, 8-10, 12-14, 16-18, 20-22, 24-26, 28-30, 32-34, 36-38  30 of 30  0.36% (0.29% to 1.21%)     linear attention: running memory
+  linear_attn.out_proj         layers 0-2, 4-6, 8-10, 12-14, 16-18, 20-22, 24-26, 28-30, 32-34, 36-38  30 of 30  2.55% (0.19% to 5.19%)     linear attention: running memory
+  mlp.experts.down_proj        layers 0-39                                                             40 of 40  0.66% (0.59% to 5.46%)     experts
+  mlp.experts.gate_up_proj     layers 0-39                                                             40 of 40  0.35% (0.22% to 0.60%)     experts
+  mlp.shared_expert.down_proj  layers 0-39                                                             40 of 40  2.70% (0.62% to 5.38%)     shared expert
+  mlp.shared_expert.gate_proj  layers 0-39                                                             40 of 40  0.43% (0.29% to 0.63%)     shared expert
+  mlp.shared_expert.up_proj    layers 0-39                                                             40 of 40  0.37% (0.30% to 0.51%)     shared expert
+  self_attn.k_proj             layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39                             10 of 10  0.38% (0.33% to 0.45%)     attention
+  self_attn.o_proj             layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39                             10 of 10  0.24% (0.16% to 2.70%)     attention
+  self_attn.q_proj             layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39                             10 of 10  0.29% (0.24% to 0.42%)     attention
+  self_attn.v_proj             layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39                             10 of 10  0.28% (0.15% to 0.35%)     attention
+
+NO DIFFERENCE IN WHAT WAS READ  (not a proof; --full reads the rest)
+  embed_tokens                                                                                         1 of 1      input: word table
+  attn_hyper_connection.input_mix_weight_down  layers 0, 2-3, 6-9, 14-15, 18-23, 27, 29, 32, 35, 39    20 of 40    mixing between layers
+  ple.ple_embedding.ngram_embedding.shard_N    layer 1                                                 1 of 128    n-gram table
+  mlp_hyper_connection.input_mix_weight_up     layers 2-3, 5-9, 13-15, 17-22, 27-29, 32, 34-35, 38-39  24 of 40    mixing between layers
+  attn_hyper_connection.input_mix_weight_up    layers 2-3, 6-9, 14-16, 18-23, 27-29, 32, 35, 38-39     22 of 40    mixing between layers
+  mlp_hyper_connection.input_mix_weight_down   layers 2-9, 14-15, 18-23, 27, 29, 32, 34-35, 38-39      23 of 40    mixing between layers
+  self_attn.indexer.index_qk_proj              layers 15, 19, 31, 35, 39                               5 of 10     attention: search index
+  visual.vision.mlp.linear_fcN                 layers 0-1, 7, 10, 26                                   6 of 54     vision
+  visual.vision.attn.proj                      layers 8-9                                              2 of 27     vision
+  visual.merger.linear_fcN                                                                             1 of 2      vision
+  visual.patch_embed.proj                                                                              1 of 1      vision
+  visual.pos_embed                                                                                     1 of 1      vision
+  mtp.*                                                                                                18 of 31    draft head: guesses words ahead
+
+SETTINGS
+  config.json             same
+  generation_config.json  same
+  tokenizer_config.json   same
+
+Read 210 MB in 34 s.

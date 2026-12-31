@@ -1,0 +1,5558 @@
+{
+ "tool": "finetune-diff 0.1.0",
+ "model": "inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+ "model_commit": "9b5786bb4c5edfbf982b7cab5d3e2f7ae086ff9e",
+ "base": "Qwen/Qwen4-35B-A3B",
+ "base_commit": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+ "tensors": {
+  "lm_head.weight": {
+   "result": "changed",
+   "change": 0.012989989016606585
+  },
+  "embed_tokens.weight": {
+   "result": "changed",
+   "change": 0.010724562929264762
+  },
+  "hyper_connection_mixer.hc_norm.weight": {
+   "result": "changed",
+   "change": 8.982013885584687e-05
+  },
+  "hyper_connection_mixer.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.0031157540057093797
+  },
+  "hyper_connection_mixer.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0015495552511853735
+  },
+  "layers.0.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.009269369722705296
+  },
+  "layers.0.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00029335537268070826
+  },
+  "layers.0.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.014060552641957647
+  },
+  "layers.0.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004875299707053987
+  },
+  "layers.0.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.0.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.004954029452510065
+  },
+  "layers.0.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.0.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.03249051029310281
+  },
+  "layers.0.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.03862783228921158
+  },
+  "layers.0.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.012724537324194056
+  },
+  "layers.0.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.01345192653143724
+  },
+  "layers.0.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.0.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.014053755687512551
+  },
+  "layers.0.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.02621618961513351
+  },
+  "layers.0.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.021405527783220243
+  },
+  "layers.0.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.0.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.04376863649284851
+  },
+  "layers.0.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.046773130136523816
+  },
+  "layers.0.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.04464900298307809
+  },
+  "layers.0.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.0.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.03175465232541423
+  },
+  "layers.0.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 7.129053832771493e-05
+  },
+  "layers.0.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.015336159997278265
+  },
+  "layers.0.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0038408105818004868
+  },
+  "layers.1.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.012421646204766702
+  },
+  "layers.1.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 5.7578131907553934e-05
+  },
+  "layers.1.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.008122490137665537
+  },
+  "layers.1.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004416471511269515
+  },
+  "layers.1.linear_attn.A_log": {
+   "result": "changed",
+   "change": 1.3316093481154157e-05
+  },
+  "layers.1.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.004659482499910308
+  },
+  "layers.1.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.1.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.018117586252223535
+  },
+  "layers.1.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.022786354714001356
+  },
+  "layers.1.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.010840251298275863
+  },
+  "layers.1.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.0138637480895545
+  },
+  "layers.1.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.1.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.015018679659384018
+  },
+  "layers.1.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.024100495005839696
+  },
+  "layers.1.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.023463066240235246
+  },
+  "layers.1.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.1.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.02344769353699966
+  },
+  "layers.1.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.024680952390601245
+  },
+  "layers.1.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.029652340631881633
+  },
+  "layers.1.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.1.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.016858826281363183
+  },
+  "layers.1.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0001272513547144836
+  },
+  "layers.1.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.011345998258154282
+  },
+  "layers.1.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.00454599648796249
+  },
+  "layers.1.ple.conv1d.weight": {
+   "result": "changed",
+   "change": 0.021244925451174394
+  },
+  "layers.1.ple.key_proj.weight": {
+   "result": "changed",
+   "change": 0.01879717189981649
+  },
+  "layers.1.ple.norm_conv.weight": {
+   "result": "changed",
+   "change": 0.0007865232905012202
+  },
+  "layers.1.ple.norm_key.weight": {
+   "result": "changed",
+   "change": 0.00084008710470612
+  },
+  "layers.1.ple.norm_query.weight": {
+   "result": "changed",
+   "change": 0.0008326921461156531
+  },
+  "layers.1.ple.ple_embedding.layer_multipliers": {
+   "result": "identical"
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_0.weight": {
+   "result": "not proven",
+   "unread_bytes": 66823211
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_1.weight": {
+   "result": "identical"
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_10.weight": {
+   "result": "not proven",
+   "unread_bytes": 21111237
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_100.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_101.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_102.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_103.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_104.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_105.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_106.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_107.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_108.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_109.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_11.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_110.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_111.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_112.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_113.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_114.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_115.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_116.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_117.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_118.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_119.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_12.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_120.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_121.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_122.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_123.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_124.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_125.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_126.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_127.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_13.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_14.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_15.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_16.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_17.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_18.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_19.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_2.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_20.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_21.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_22.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_23.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_24.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_25.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_26.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_27.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_28.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_29.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_3.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_30.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_31.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_32.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_33.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_34.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_35.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_36.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_37.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_38.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_39.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_4.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_40.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_41.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_42.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_43.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_44.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_45.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_46.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_47.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_48.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_49.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_5.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_50.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_51.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_52.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_53.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_54.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_55.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_56.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_57.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_58.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_59.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_6.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_60.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_61.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_62.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_63.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_64.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_65.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_66.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_67.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_68.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_69.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_7.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_70.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_71.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_72.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_73.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_74.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_75.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_76.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_77.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_78.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_79.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_8.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_80.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_81.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_82.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_83.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_84.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_85.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_86.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_87.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_88.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_89.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_9.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_90.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_91.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_92.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_93.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_94.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_95.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_96.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_97.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_98.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_embedding.shard_99.weight": {
+   "result": "not proven",
+   "unread_bytes": 319417344
+  },
+  "layers.1.ple.ple_embedding.ngram_heads_offsets": {
+   "result": "identical"
+  },
+  "layers.1.ple.ple_embedding.ngram_heads_vocab_sizes": {
+   "result": "identical"
+  },
+  "layers.1.ple.value_proj.weight": {
+   "result": "changed",
+   "change": 0.019751982444291504
+  },
+  "layers.10.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.01924144332078568
+  },
+  "layers.10.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00022318390242065609
+  },
+  "layers.10.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.007902180964254208
+  },
+  "layers.10.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004513000385202295
+  },
+  "layers.10.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.10.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.003176772217496929
+  },
+  "layers.10.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.10.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.020903435635757847
+  },
+  "layers.10.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.02636238317948042
+  },
+  "layers.10.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.012187805593377503
+  },
+  "layers.10.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.013196541999937372
+  },
+  "layers.10.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.10.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.014269815490853974
+  },
+  "layers.10.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.026595156087986467
+  },
+  "layers.10.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.024333120292214384
+  },
+  "layers.10.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.10.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.02426994217504824
+  },
+  "layers.10.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.027122200377541105
+  },
+  "layers.10.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.029605724285279904
+  },
+  "layers.10.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.10.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.019084818716579903
+  },
+  "layers.10.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0002863296250816122
+  },
+  "layers.10.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.010960696657251301
+  },
+  "layers.10.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0044052491251036765
+  },
+  "layers.11.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.018377427580630334
+  },
+  "layers.11.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00019782761442756864
+  },
+  "layers.11.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.00929377280543238
+  },
+  "layers.11.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.003818198915026324
+  },
+  "layers.11.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.029447218180959894
+  },
+  "layers.11.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.0246203670830335
+  },
+  "layers.11.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.11.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.023636988246428497
+  },
+  "layers.11.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.02831756376397922
+  },
+  "layers.11.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.0273642283376173
+  },
+  "layers.11.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.11.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.014202621391529554
+  },
+  "layers.11.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0003439834863704745
+  },
+  "layers.11.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.0134797675491793
+  },
+  "layers.11.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0050217853685737305
+  },
+  "layers.11.self_attn.indexer.index_qk_proj.weight": {
+   "result": "changed",
+   "change": 0.09136445268753024
+  },
+  "layers.11.self_attn.indexer.k_layernorm.weight": {
+   "result": "changed",
+   "change": 0.004414599153657775
+  },
+  "layers.11.self_attn.indexer.q_layernorm.weight": {
+   "result": "changed",
+   "change": 0.0033914197812800876
+  },
+  "layers.11.self_attn.k_norm.weight": {
+   "result": "changed",
+   "change": 5.824914044702191e-05
+  },
+  "layers.11.self_attn.k_proj.weight": {
+   "result": "changed",
+   "change": 0.02131810224546673
+  },
+  "layers.11.self_attn.o_proj.weight": {
+   "result": "changed",
+   "change": 0.011259716871183581
+  },
+  "layers.11.self_attn.q_norm.weight": {
+   "result": "identical"
+  },
+  "layers.11.self_attn.q_proj.weight": {
+   "result": "changed",
+   "change": 0.013522724491046962
+  },
+  "layers.11.self_attn.v_proj.weight": {
+   "result": "changed",
+   "change": 0.015617751244375894
+  },
+  "layers.12.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.022551496552090204
+  },
+  "layers.12.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00017405166454442737
+  },
+  "layers.12.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.010738294958742317
+  },
+  "layers.12.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.005125685552106609
+  },
+  "layers.12.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.12.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.00282124640960845
+  },
+  "layers.12.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.12.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.023051068375089696
+  },
+  "layers.12.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.030566892789947262
+  },
+  "layers.12.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.010840958728416285
+  },
+  "layers.12.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.014604647797403397
+  },
+  "layers.12.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.12.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.014331585986123807
+  },
+  "layers.12.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.02644755524717375
+  },
+  "layers.12.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.022695922454238158
+  },
+  "layers.12.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.12.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.022941073542621454
+  },
+  "layers.12.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.03030883131793478
+  },
+  "layers.12.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.02918746409289853
+  },
+  "layers.12.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.12.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.023121949533578427
+  },
+  "layers.12.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0002597783188226165
+  },
+  "layers.12.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.024126761104524393
+  },
+  "layers.12.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004881976422784231
+  },
+  "layers.13.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.017963335786429026
+  },
+  "layers.13.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00015599416869782213
+  },
+  "layers.13.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.01069440635768772
+  },
+  "layers.13.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004681447022594262
+  },
+  "layers.13.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.13.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0027240947971612192
+  },
+  "layers.13.linear_attn.dt_bias": {
+   "result": "changed",
+   "change": 9.193532332298403e-06
+  },
+  "layers.13.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.023732923281535298
+  },
+  "layers.13.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.03204038768303417
+  },
+  "layers.13.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.010988642959431501
+  },
+  "layers.13.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.013846023493078318
+  },
+  "layers.13.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.13.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.01421270871380637
+  },
+  "layers.13.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.03017389853041133
+  },
+  "layers.13.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.02807668979516811
+  },
+  "layers.13.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.13.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.024950107924348246
+  },
+  "layers.13.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.03050330155757154
+  },
+  "layers.13.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.024828928778456397
+  },
+  "layers.13.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.13.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.02006959353511352
+  },
+  "layers.13.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0003139712710073188
+  },
+  "layers.13.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.01349073004320084
+  },
+  "layers.13.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0049059065827952
+  },
+  "layers.14.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.021841819014704892
+  },
+  "layers.14.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0001365859899883577
+  },
+  "layers.14.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.009146577923636018
+  },
+  "layers.14.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.005234518364978605
+  },
+  "layers.14.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.14.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0022412271678246137
+  },
+  "layers.14.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.14.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.022624377128745883
+  },
+  "layers.14.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.02806056621650165
+  },
+  "layers.14.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.010398801234515984
+  },
+  "layers.14.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.014643655448159829
+  },
+  "layers.14.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.14.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.01616431622056167
+  },
+  "layers.14.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.02889910966531991
+  },
+  "layers.14.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.023686605828030047
+  },
+  "layers.14.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.14.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.02960117790804669
+  },
+  "layers.14.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.0312615249914659
+  },
+  "layers.14.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.03100861327213954
+  },
+  "layers.14.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.14.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.029052582624101698
+  },
+  "layers.14.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.000508584960720827
+  },
+  "layers.14.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.011247287282778127
+  },
+  "layers.14.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004968003405683311
+  },
+  "layers.15.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.019988503213318912
+  },
+  "layers.15.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0002967834414620126
+  },
+  "layers.15.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.009724043472689174
+  },
+  "layers.15.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0043758198071912275
+  },
+  "layers.15.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.027722541933729694
+  },
+  "layers.15.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.02697347268735149
+  },
+  "layers.15.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.15.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.02905047079156291
+  },
+  "layers.15.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.03407157985806075
+  },
+  "layers.15.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.031700763203813265
+  },
+  "layers.15.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.15.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.02096652798372044
+  },
+  "layers.15.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00031095337252049084
+  },
+  "layers.15.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.01949724209142129
+  },
+  "layers.15.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004728818444212219
+  },
+  "layers.15.self_attn.indexer.index_qk_proj.weight": {
+   "result": "changed",
+   "change": 0.06139971700538408
+  },
+  "layers.15.self_attn.indexer.k_layernorm.weight": {
+   "result": "changed",
+   "change": 0.0035402656505488595
+  },
+  "layers.15.self_attn.indexer.q_layernorm.weight": {
+   "result": "changed",
+   "change": 0.00316028131218813
+  },
+  "layers.15.self_attn.k_norm.weight": {
+   "result": "changed",
+   "change": 4.1324308762091354e-05
+  },
+  "layers.15.self_attn.k_proj.weight": {
+   "result": "changed",
+   "change": 0.021652027261444343
+  },
+  "layers.15.self_attn.o_proj.weight": {
+   "result": "changed",
+   "change": 0.01392228620140633
+  },
+  "layers.15.self_attn.q_norm.weight": {
+   "result": "identical"
+  },
+  "layers.15.self_attn.q_proj.weight": {
+   "result": "changed",
+   "change": 0.01587887684071462
+  },
+  "layers.15.self_attn.v_proj.weight": {
+   "result": "changed",
+   "change": 0.01544557775985515
+  },
+  "layers.16.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.020455421077317203
+  },
+  "layers.16.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00020009516501908375
+  },
+  "layers.16.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.01041943997406248
+  },
+  "layers.16.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.005194768965748389
+  },
+  "layers.16.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.16.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0017992162374053933
+  },
+  "layers.16.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.16.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.021206660844846806
+  },
+  "layers.16.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.028728604521968133
+  },
+  "layers.16.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.00980519589461158
+  },
+  "layers.16.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.012920883877321458
+  },
+  "layers.16.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.16.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.017146994626276682
+  },
+  "layers.16.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.02764488934927411
+  },
+  "layers.16.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.024921338060690152
+  },
+  "layers.16.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.16.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.028499514842722458
+  },
+  "layers.16.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.034756460572223
+  },
+  "layers.16.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.025281817509041668
+  },
+  "layers.16.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.16.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.020337369294981165
+  },
+  "layers.16.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0004015107207738648
+  },
+  "layers.16.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.015392980221913854
+  },
+  "layers.16.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004554894004219678
+  },
+  "layers.17.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.020310243667766535
+  },
+  "layers.17.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0003337604463214578
+  },
+  "layers.17.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.012032080063603406
+  },
+  "layers.17.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004865275846506209
+  },
+  "layers.17.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.17.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0026879254335102237
+  },
+  "layers.17.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.17.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.025758899107995628
+  },
+  "layers.17.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.03398337409488681
+  },
+  "layers.17.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.011718892190113853
+  },
+  "layers.17.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.018057025554740935
+  },
+  "layers.17.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.17.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.013784603143440155
+  },
+  "layers.17.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.030527278700671852
+  },
+  "layers.17.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.027830106879228777
+  },
+  "layers.17.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.17.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.02684440728425009
+  },
+  "layers.17.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.04006166210091476
+  },
+  "layers.17.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.02559104843373027
+  },
+  "layers.17.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.17.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.014655164725289879
+  },
+  "layers.17.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.000300664175389086
+  },
+  "layers.17.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.017351844637438225
+  },
+  "layers.17.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004521410632816711
+  },
+  "layers.18.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.02233254506233625
+  },
+  "layers.18.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00014001647021798098
+  },
+  "layers.18.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.009993418319772858
+  },
+  "layers.18.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0055503883206421195
+  },
+  "layers.18.linear_attn.A_log": {
+   "result": "changed",
+   "change": 2.581604032232675e-05
+  },
+  "layers.18.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.002098431754788955
+  },
+  "layers.18.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.18.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.025418453587871148
+  },
+  "layers.18.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.03251927872123764
+  },
+  "layers.18.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.014107617855925535
+  },
+  "layers.18.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.018596159174570647
+  },
+  "layers.18.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.18.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.014699170931791974
+  },
+  "layers.18.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.02894198493948295
+  },
+  "layers.18.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.02545853849048257
+  },
+  "layers.18.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.18.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.030943048812241015
+  },
+  "layers.18.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.031626500474204455
+  },
+  "layers.18.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.029811056745737943
+  },
+  "layers.18.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.18.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.02214115874408306
+  },
+  "layers.18.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0005541847657871097
+  },
+  "layers.18.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.028988744203243315
+  },
+  "layers.18.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.006003201206108716
+  },
+  "layers.19.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.01589578674858947
+  },
+  "layers.19.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00039593407901354654
+  },
+  "layers.19.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.010245461580294938
+  },
+  "layers.19.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004505715014283984
+  },
+  "layers.19.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.026646654390881742
+  },
+  "layers.19.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.027796983150406254
+  },
+  "layers.19.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.19.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.02596655184805517
+  },
+  "layers.19.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.03919350029231847
+  },
+  "layers.19.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.03224113453527307
+  },
+  "layers.19.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.19.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.012156396357008582
+  },
+  "layers.19.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00023057532040929535
+  },
+  "layers.19.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.01809497671744416
+  },
+  "layers.19.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004764253100890738
+  },
+  "layers.19.self_attn.indexer.index_qk_proj.weight": {
+   "result": "changed",
+   "change": 0.05133131124987521
+  },
+  "layers.19.self_attn.indexer.k_layernorm.weight": {
+   "result": "changed",
+   "change": 0.004805169419401867
+  },
+  "layers.19.self_attn.indexer.q_layernorm.weight": {
+   "result": "changed",
+   "change": 0.003668660319256242
+  },
+  "layers.19.self_attn.k_norm.weight": {
+   "result": "changed",
+   "change": 0.0002661933586510545
+  },
+  "layers.19.self_attn.k_proj.weight": {
+   "result": "changed",
+   "change": 0.018734651979653724
+  },
+  "layers.19.self_attn.o_proj.weight": {
+   "result": "changed",
+   "change": 0.009362968383773101
+  },
+  "layers.19.self_attn.q_norm.weight": {
+   "result": "changed",
+   "change": 0.0004365413234976929
+  },
+  "layers.19.self_attn.q_proj.weight": {
+   "result": "changed",
+   "change": 0.019667670240719703
+  },
+  "layers.19.self_attn.v_proj.weight": {
+   "result": "changed",
+   "change": 0.015112286463564184
+  },
+  "layers.2.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.012874538812213732
+  },
+  "layers.2.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00012846047141337088
+  },
+  "layers.2.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.007884872933447267
+  },
+  "layers.2.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004463290645704901
+  },
+  "layers.2.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.2.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0038826188054168253
+  },
+  "layers.2.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.2.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.018422269813452078
+  },
+  "layers.2.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.024143274330539463
+  },
+  "layers.2.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.010604134999502439
+  },
+  "layers.2.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.012169196455109327
+  },
+  "layers.2.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.2.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.015172291186021628
+  },
+  "layers.2.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.025651173313404208
+  },
+  "layers.2.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.02397928292865682
+  },
+  "layers.2.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.2.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.02659215390085033
+  },
+  "layers.2.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.025137070148955862
+  },
+  "layers.2.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.03138983959713251
+  },
+  "layers.2.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.2.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.01754482082459977
+  },
+  "layers.2.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0002204810809180789
+  },
+  "layers.2.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.010744729986704428
+  },
+  "layers.2.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004399562497691701
+  },
+  "layers.20.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.020544377257998122
+  },
+  "layers.20.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00019100654610883588
+  },
+  "layers.20.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.00988723663623085
+  },
+  "layers.20.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.007793158026251716
+  },
+  "layers.20.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.20.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0019610319495617277
+  },
+  "layers.20.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.20.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.028129524181700463
+  },
+  "layers.20.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.04072631152694102
+  },
+  "layers.20.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.013044276978042233
+  },
+  "layers.20.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.014921400355021295
+  },
+  "layers.20.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.20.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.01675832856844539
+  },
+  "layers.20.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.027697420553516747
+  },
+  "layers.20.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.026902927829254224
+  },
+  "layers.20.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.20.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.026610238817086053
+  },
+  "layers.20.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.04377260116456875
+  },
+  "layers.20.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.029745602402569214
+  },
+  "layers.20.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.20.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.015765663507952297
+  },
+  "layers.20.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00018659992023747514
+  },
+  "layers.20.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.020275303783357297
+  },
+  "layers.20.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0044464522551004295
+  },
+  "layers.21.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.017599356028796042
+  },
+  "layers.21.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00030349330640487836
+  },
+  "layers.21.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.010675569921432046
+  },
+  "layers.21.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.006315313354854335
+  },
+  "layers.21.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.21.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0023414330008769643
+  },
+  "layers.21.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.21.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.027611570179698838
+  },
+  "layers.21.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.031805323828867756
+  },
+  "layers.21.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.011146211231187548
+  },
+  "layers.21.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.01699750843230475
+  },
+  "layers.21.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.21.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.013916901092214782
+  },
+  "layers.21.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.02691581716589319
+  },
+  "layers.21.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.023928026439456795
+  },
+  "layers.21.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.21.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.028940554949346414
+  },
+  "layers.21.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.03957109519039528
+  },
+  "layers.21.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.024550632798932777
+  },
+  "layers.21.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.21.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.021604902499111043
+  },
+  "layers.21.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00040932685828601
+  },
+  "layers.21.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.01605109380201026
+  },
+  "layers.21.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0048238616637024945
+  },
+  "layers.22.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.026399131869054616
+  },
+  "layers.22.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0002075488460293295
+  },
+  "layers.22.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.013976201311695633
+  },
+  "layers.22.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.006211444667149635
+  },
+  "layers.22.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.22.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0020394797257387155
+  },
+  "layers.22.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.22.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.024160121097489017
+  },
+  "layers.22.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.03194693963222566
+  },
+  "layers.22.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.010800028484905373
+  },
+  "layers.22.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.017945179601690738
+  },
+  "layers.22.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.22.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.0127541264333665
+  },
+  "layers.22.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.026382547833762166
+  },
+  "layers.22.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.027119484977422757
+  },
+  "layers.22.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.22.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.027330576400476904
+  },
+  "layers.22.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.031667105493333486
+  },
+  "layers.22.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.023115945592835325
+  },
+  "layers.22.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.22.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.019788610788808236
+  },
+  "layers.22.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0002742264688964437
+  },
+  "layers.22.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.017759443805366436
+  },
+  "layers.22.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004770217265732884
+  },
+  "layers.23.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.01748745058017743
+  },
+  "layers.23.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00014453929134498477
+  },
+  "layers.23.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.013614388715767206
+  },
+  "layers.23.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.005122583298048476
+  },
+  "layers.23.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.02570563862158067
+  },
+  "layers.23.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.027138717945975648
+  },
+  "layers.23.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.23.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.02960173137049294
+  },
+  "layers.23.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.0344610615475633
+  },
+  "layers.23.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.023227746756106903
+  },
+  "layers.23.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.23.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.01453628368411591
+  },
+  "layers.23.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00023218227551852246
+  },
+  "layers.23.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.01995907549860488
+  },
+  "layers.23.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004665838748226907
+  },
+  "layers.23.self_attn.indexer.index_qk_proj.weight": {
+   "result": "changed",
+   "change": 0.06876329178387004
+  },
+  "layers.23.self_attn.indexer.k_layernorm.weight": {
+   "result": "changed",
+   "change": 0.0036507601669051527
+  },
+  "layers.23.self_attn.indexer.q_layernorm.weight": {
+   "result": "changed",
+   "change": 0.003690646996228394
+  },
+  "layers.23.self_attn.k_norm.weight": {
+   "result": "changed",
+   "change": 0.00021838018830679074
+  },
+  "layers.23.self_attn.k_proj.weight": {
+   "result": "changed",
+   "change": 0.02584821460673863
+  },
+  "layers.23.self_attn.o_proj.weight": {
+   "result": "changed",
+   "change": 0.010484897173826195
+  },
+  "layers.23.self_attn.q_norm.weight": {
+   "result": "changed",
+   "change": 0.0002741181942479356
+  },
+  "layers.23.self_attn.q_proj.weight": {
+   "result": "changed",
+   "change": 0.02106481688947467
+  },
+  "layers.23.self_attn.v_proj.weight": {
+   "result": "changed",
+   "change": 0.011340027479350789
+  },
+  "layers.24.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.01758345315070507
+  },
+  "layers.24.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00024267841931042798
+  },
+  "layers.24.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.013951345868751614
+  },
+  "layers.24.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.007777138061661445
+  },
+  "layers.24.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.24.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0016721366724482154
+  },
+  "layers.24.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.24.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.025687308772729654
+  },
+  "layers.24.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.03620570555071105
+  },
+  "layers.24.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.01100162229576215
+  },
+  "layers.24.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.018891070627995173
+  },
+  "layers.24.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.24.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.016911015024286116
+  },
+  "layers.24.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.02444944984682005
+  },
+  "layers.24.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.02643983030433743
+  },
+  "layers.24.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.24.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.02627747662762226
+  },
+  "layers.24.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.034251342408244546
+  },
+  "layers.24.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.029463742302746686
+  },
+  "layers.24.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.24.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.019996387690214175
+  },
+  "layers.24.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0002652641176353557
+  },
+  "layers.24.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.021681965903006046
+  },
+  "layers.24.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004358539090887302
+  },
+  "layers.25.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.021354647037658422
+  },
+  "layers.25.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00013846535372721665
+  },
+  "layers.25.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.012454579060361489
+  },
+  "layers.25.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.007177011041969788
+  },
+  "layers.25.linear_attn.A_log": {
+   "result": "changed",
+   "change": 2.6650195766892145e-05
+  },
+  "layers.25.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0018591587828230898
+  },
+  "layers.25.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.25.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.028597332733091386
+  },
+  "layers.25.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.03115425624857385
+  },
+  "layers.25.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.012354962525488724
+  },
+  "layers.25.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.020223224976077574
+  },
+  "layers.25.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.25.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.011921670870672167
+  },
+  "layers.25.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.027952773839870427
+  },
+  "layers.25.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.027609181036261213
+  },
+  "layers.25.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.25.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.026717354861066227
+  },
+  "layers.25.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.04330977278330281
+  },
+  "layers.25.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.02950186397594086
+  },
+  "layers.25.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.25.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.02116565919552591
+  },
+  "layers.25.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00015660895676664616
+  },
+  "layers.25.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.02959283044489086
+  },
+  "layers.25.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004848956554436065
+  },
+  "layers.26.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.022983771088395607
+  },
+  "layers.26.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 9.197671953822809e-05
+  },
+  "layers.26.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.013066575576405911
+  },
+  "layers.26.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.006703872524409737
+  },
+  "layers.26.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.26.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0019724228371517253
+  },
+  "layers.26.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.26.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.02690073430330185
+  },
+  "layers.26.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.0365519476828741
+  },
+  "layers.26.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.013491287511286556
+  },
+  "layers.26.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.01901189723815808
+  },
+  "layers.26.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.26.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.017521732869463374
+  },
+  "layers.26.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.026150400259941815
+  },
+  "layers.26.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.02307567500189203
+  },
+  "layers.26.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.26.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.030058587892783983
+  },
+  "layers.26.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.03427114446651688
+  },
+  "layers.26.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.02367542810316735
+  },
+  "layers.26.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.26.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.018934548184008877
+  },
+  "layers.26.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00010224313198036533
+  },
+  "layers.26.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.01408935725918089
+  },
+  "layers.26.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004354033000379697
+  },
+  "layers.27.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.01903203953742129
+  },
+  "layers.27.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00017413322927689088
+  },
+  "layers.27.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.010306156792074498
+  },
+  "layers.27.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.006171798700544484
+  },
+  "layers.27.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.0230048812296633
+  },
+  "layers.27.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.023168750240207717
+  },
+  "layers.27.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.27.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.025134298879574156
+  },
+  "layers.27.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.03030289114985631
+  },
+  "layers.27.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.029079216351538838
+  },
+  "layers.27.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.27.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.02238279817160695
+  },
+  "layers.27.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00016351792909862113
+  },
+  "layers.27.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.0180938938596702
+  },
+  "layers.27.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.00439296901243624
+  },
+  "layers.27.self_attn.indexer.index_qk_proj.weight": {
+   "result": "changed",
+   "change": 0.053692091253490705
+  },
+  "layers.27.self_attn.indexer.k_layernorm.weight": {
+   "result": "changed",
+   "change": 0.003586219503384388
+  },
+  "layers.27.self_attn.indexer.q_layernorm.weight": {
+   "result": "changed",
+   "change": 0.0032578001066182
+  },
+  "layers.27.self_attn.k_norm.weight": {
+   "result": "changed",
+   "change": 0.00026758051259031585
+  },
+  "layers.27.self_attn.k_proj.weight": {
+   "result": "changed",
+   "change": 0.022591546360450375
+  },
+  "layers.27.self_attn.o_proj.weight": {
+   "result": "changed",
+   "change": 0.01897715202181924
+  },
+  "layers.27.self_attn.q_norm.weight": {
+   "result": "changed",
+   "change": 0.00027273647151981065
+  },
+  "layers.27.self_attn.q_proj.weight": {
+   "result": "changed",
+   "change": 0.012559655213394375
+  },
+  "layers.27.self_attn.v_proj.weight": {
+   "result": "changed",
+   "change": 0.014967497431513384
+  },
+  "layers.28.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.031128253436530435
+  },
+  "layers.28.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0003128125527066457
+  },
+  "layers.28.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.013969902752237202
+  },
+  "layers.28.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.009806712631294049
+  },
+  "layers.28.linear_attn.A_log": {
+   "result": "changed",
+   "change": 6.056582373724399e-06
+  },
+  "layers.28.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0022276172059608208
+  },
+  "layers.28.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.28.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.02955080502459103
+  },
+  "layers.28.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.039089404174033754
+  },
+  "layers.28.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.012449122247161453
+  },
+  "layers.28.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.01898810308341135
+  },
+  "layers.28.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.28.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.017888876614618934
+  },
+  "layers.28.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.02388227284245332
+  },
+  "layers.28.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.025112894419001518
+  },
+  "layers.28.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.28.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.02532766499009669
+  },
+  "layers.28.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.03213035240468734
+  },
+  "layers.28.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.031559562242792445
+  },
+  "layers.28.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.28.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.024261928474111957
+  },
+  "layers.28.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00014556871835733157
+  },
+  "layers.28.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.03372509652525333
+  },
+  "layers.28.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004676440371707353
+  },
+  "layers.29.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.025091493653504784
+  },
+  "layers.29.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0001090851656365557
+  },
+  "layers.29.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.012385788747401533
+  },
+  "layers.29.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.005952601039605036
+  },
+  "layers.29.linear_attn.A_log": {
+   "result": "changed",
+   "change": 2.5665513412466074e-05
+  },
+  "layers.29.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0018481400646935557
+  },
+  "layers.29.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.29.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.025275018592366652
+  },
+  "layers.29.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.03845066656740859
+  },
+  "layers.29.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.013420807159271764
+  },
+  "layers.29.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.0212117452491294
+  },
+  "layers.29.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.29.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.01429469145670718
+  },
+  "layers.29.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.023888105559711287
+  },
+  "layers.29.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.023758308964900617
+  },
+  "layers.29.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.29.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.028639473936016777
+  },
+  "layers.29.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.03341133855502445
+  },
+  "layers.29.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.030919411769298563
+  },
+  "layers.29.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.29.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.02438112267317783
+  },
+  "layers.29.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00018684701162986712
+  },
+  "layers.29.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.01746495809169824
+  },
+  "layers.29.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0045141945175109595
+  },
+  "layers.3.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.017715820854258844
+  },
+  "layers.3.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00015512971412826214
+  },
+  "layers.3.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.010333696847528624
+  },
+  "layers.3.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004115143556899039
+  },
+  "layers.3.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.025128024786687967
+  },
+  "layers.3.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.022962291404463396
+  },
+  "layers.3.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.3.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.022291654254039873
+  },
+  "layers.3.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.03272319170411182
+  },
+  "layers.3.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.028528213068599085
+  },
+  "layers.3.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.3.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.01947877507287461
+  },
+  "layers.3.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00015662797034484644
+  },
+  "layers.3.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.022407215157973063
+  },
+  "layers.3.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004372928317589697
+  },
+  "layers.3.self_attn.indexer.index_qk_proj.weight": {
+   "result": "changed",
+   "change": 0.07879734719619569
+  },
+  "layers.3.self_attn.indexer.k_layernorm.weight": {
+   "result": "changed",
+   "change": 0.007259146103797333
+  },
+  "layers.3.self_attn.indexer.q_layernorm.weight": {
+   "result": "changed",
+   "change": 0.007758867074900825
+  },
+  "layers.3.self_attn.k_norm.weight": {
+   "result": "changed",
+   "change": 0.0001498871869538146
+  },
+  "layers.3.self_attn.k_proj.weight": {
+   "result": "changed",
+   "change": 0.020825918216232146
+  },
+  "layers.3.self_attn.o_proj.weight": {
+   "result": "changed",
+   "change": 0.01961433568016514
+  },
+  "layers.3.self_attn.q_norm.weight": {
+   "result": "changed",
+   "change": 0.00034799799832805635
+  },
+  "layers.3.self_attn.q_proj.weight": {
+   "result": "changed",
+   "change": 0.019937011505936294
+  },
+  "layers.3.self_attn.v_proj.weight": {
+   "result": "changed",
+   "change": 0.014113139614161342
+  },
+  "layers.30.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.03617692205802597
+  },
+  "layers.30.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.000133322604473115
+  },
+  "layers.30.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.011652167936708476
+  },
+  "layers.30.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.007701911478285614
+  },
+  "layers.30.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.30.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0017917921035062138
+  },
+  "layers.30.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.30.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.027702163895345855
+  },
+  "layers.30.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.036939739123527625
+  },
+  "layers.30.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.01659915138445121
+  },
+  "layers.30.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.02036947552713347
+  },
+  "layers.30.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.30.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.02089094381540267
+  },
+  "layers.30.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.02482705635889878
+  },
+  "layers.30.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.025910276917759902
+  },
+  "layers.30.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.30.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.02331481506228381
+  },
+  "layers.30.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.029721735372816773
+  },
+  "layers.30.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.030073864966370007
+  },
+  "layers.30.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.30.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.020377500502655122
+  },
+  "layers.30.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00017370559059264425
+  },
+  "layers.30.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.01903212849386114
+  },
+  "layers.30.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004837528094829264
+  },
+  "layers.31.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.01839778620245394
+  },
+  "layers.31.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00024158832270543208
+  },
+  "layers.31.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.011888259160782726
+  },
+  "layers.31.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0059917826207382735
+  },
+  "layers.31.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.021918696069308866
+  },
+  "layers.31.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.024424361576568937
+  },
+  "layers.31.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.31.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.026261177031478657
+  },
+  "layers.31.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.03072440118179327
+  },
+  "layers.31.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.02591835121167227
+  },
+  "layers.31.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.31.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.018882445365042196
+  },
+  "layers.31.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00016923711037119017
+  },
+  "layers.31.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.016950630694361715
+  },
+  "layers.31.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004247017754043735
+  },
+  "layers.31.self_attn.indexer.index_qk_proj.weight": {
+   "result": "changed",
+   "change": 0.09779279467921215
+  },
+  "layers.31.self_attn.indexer.k_layernorm.weight": {
+   "result": "changed",
+   "change": 0.0033197245553533033
+  },
+  "layers.31.self_attn.indexer.q_layernorm.weight": {
+   "result": "changed",
+   "change": 0.002421626499763574
+  },
+  "layers.31.self_attn.k_norm.weight": {
+   "result": "identical"
+  },
+  "layers.31.self_attn.k_proj.weight": {
+   "result": "changed",
+   "change": 0.01957385078593606
+  },
+  "layers.31.self_attn.o_proj.weight": {
+   "result": "changed",
+   "change": 0.019076180444878174
+  },
+  "layers.31.self_attn.q_norm.weight": {
+   "result": "changed",
+   "change": 0.0002777871701329825
+  },
+  "layers.31.self_attn.q_proj.weight": {
+   "result": "changed",
+   "change": 0.014530111801111698
+  },
+  "layers.31.self_attn.v_proj.weight": {
+   "result": "changed",
+   "change": 0.009929263166989496
+  },
+  "layers.32.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.02602831601026102
+  },
+  "layers.32.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00020911061340222193
+  },
+  "layers.32.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.011602221447860687
+  },
+  "layers.32.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.00688174605314951
+  },
+  "layers.32.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.32.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.00247075218016472
+  },
+  "layers.32.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.32.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.02768647023864984
+  },
+  "layers.32.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.03876654131489374
+  },
+  "layers.32.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.013803274456149962
+  },
+  "layers.32.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.01663556467531732
+  },
+  "layers.32.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.32.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.018143209356099334
+  },
+  "layers.32.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.02452126552291672
+  },
+  "layers.32.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.026178517185265825
+  },
+  "layers.32.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.32.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.025358582815517356
+  },
+  "layers.32.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.02925548727861377
+  },
+  "layers.32.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.03290510305846021
+  },
+  "layers.32.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.32.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.0196750831846812
+  },
+  "layers.32.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00016277982333043792
+  },
+  "layers.32.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.017091386172964247
+  },
+  "layers.32.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0040453899308536875
+  },
+  "layers.33.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.02095223803705017
+  },
+  "layers.33.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 6.725885815875227e-05
+  },
+  "layers.33.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.015901845661106875
+  },
+  "layers.33.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0055302560515067545
+  },
+  "layers.33.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.33.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0015792168374942125
+  },
+  "layers.33.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.33.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.02383542667753066
+  },
+  "layers.33.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.03735199834171988
+  },
+  "layers.33.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.013911291132138421
+  },
+  "layers.33.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.018556225498383684
+  },
+  "layers.33.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.33.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.012345980280149087
+  },
+  "layers.33.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.025504030929966864
+  },
+  "layers.33.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.028038464869990006
+  },
+  "layers.33.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.33.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.0232167790507473
+  },
+  "layers.33.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.028683956991956045
+  },
+  "layers.33.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.028979017477480284
+  },
+  "layers.33.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.33.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.021328239665783455
+  },
+  "layers.33.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00020683999017684807
+  },
+  "layers.33.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.018527271393980308
+  },
+  "layers.33.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004027753606857451
+  },
+  "layers.34.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.0227490530168732
+  },
+  "layers.34.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0001981990287328878
+  },
+  "layers.34.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.014110286619976174
+  },
+  "layers.34.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0077112890444496025
+  },
+  "layers.34.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.34.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.002306658300012199
+  },
+  "layers.34.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.34.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.03322422681300518
+  },
+  "layers.34.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.049201749998047564
+  },
+  "layers.34.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.014464561447149044
+  },
+  "layers.34.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.022956873956442265
+  },
+  "layers.34.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.34.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.016972048768908704
+  },
+  "layers.34.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.02533115094025436
+  },
+  "layers.34.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.025414613067847494
+  },
+  "layers.34.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.34.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.025302872207691198
+  },
+  "layers.34.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.03192421515148294
+  },
+  "layers.34.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.03508610830497587
+  },
+  "layers.34.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.34.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.021355865393018113
+  },
+  "layers.34.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00016859238089403708
+  },
+  "layers.34.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.015131349575032642
+  },
+  "layers.34.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0043516684803228175
+  },
+  "layers.35.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.01427998713124062
+  },
+  "layers.35.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00020366689631123573
+  },
+  "layers.35.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.011744647020200616
+  },
+  "layers.35.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.007409591477995149
+  },
+  "layers.35.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.024101405611135725
+  },
+  "layers.35.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.025178358794907596
+  },
+  "layers.35.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.35.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.023609139200664344
+  },
+  "layers.35.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.02543770927121846
+  },
+  "layers.35.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.035463750086269404
+  },
+  "layers.35.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.35.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.023112161174293096
+  },
+  "layers.35.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 6.66069546687496e-05
+  },
+  "layers.35.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.013462565396984713
+  },
+  "layers.35.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.005014903409580441
+  },
+  "layers.35.self_attn.indexer.index_qk_proj.weight": {
+   "result": "changed",
+   "change": 0.05358516461088725
+  },
+  "layers.35.self_attn.indexer.k_layernorm.weight": {
+   "result": "changed",
+   "change": 0.003359350820840863
+  },
+  "layers.35.self_attn.indexer.q_layernorm.weight": {
+   "result": "changed",
+   "change": 0.0034310033470504
+  },
+  "layers.35.self_attn.k_norm.weight": {
+   "result": "changed",
+   "change": 0.0002945901346886496
+  },
+  "layers.35.self_attn.k_proj.weight": {
+   "result": "changed",
+   "change": 0.021308547249640295
+  },
+  "layers.35.self_attn.o_proj.weight": {
+   "result": "changed",
+   "change": 0.01231100255933625
+  },
+  "layers.35.self_attn.q_norm.weight": {
+   "result": "changed",
+   "change": 0.0005547541014350247
+  },
+  "layers.35.self_attn.q_proj.weight": {
+   "result": "changed",
+   "change": 0.015943117390525723
+  },
+  "layers.35.self_attn.v_proj.weight": {
+   "result": "changed",
+   "change": 0.008711086168811161
+  },
+  "layers.36.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.0253517305140766
+  },
+  "layers.36.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00013705749917163109
+  },
+  "layers.36.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.013215799238422261
+  },
+  "layers.36.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.007609541517400262
+  },
+  "layers.36.linear_attn.A_log": {
+   "result": "changed",
+   "change": 4.136147863508846e-05
+  },
+  "layers.36.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0020088646852865783
+  },
+  "layers.36.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.36.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.04360134524460311
+  },
+  "layers.36.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.05839027480871495
+  },
+  "layers.36.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.01680783681046651
+  },
+  "layers.36.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.019483786532560297
+  },
+  "layers.36.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.36.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.013065629499558699
+  },
+  "layers.36.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.024547461013553838
+  },
+  "layers.36.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.022076750052342355
+  },
+  "layers.36.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.36.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.026001498830900516
+  },
+  "layers.36.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.026143559675443413
+  },
+  "layers.36.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.025897060669471075
+  },
+  "layers.36.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.36.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.02214731713918065
+  },
+  "layers.36.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00018264968549390364
+  },
+  "layers.36.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.013143314700978678
+  },
+  "layers.36.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.005157581842618315
+  },
+  "layers.37.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.026894756966937293
+  },
+  "layers.37.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 9.825361238570186e-05
+  },
+  "layers.37.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.011893028333276401
+  },
+  "layers.37.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.005442194152195087
+  },
+  "layers.37.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.37.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0015626744298785755
+  },
+  "layers.37.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.37.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.024307897148456433
+  },
+  "layers.37.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.03205343637134201
+  },
+  "layers.37.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.012481043559748092
+  },
+  "layers.37.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.014568976372382263
+  },
+  "layers.37.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.37.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.014140705844341463
+  },
+  "layers.37.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.02612326388895896
+  },
+  "layers.37.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.026913525282120862
+  },
+  "layers.37.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.37.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.026562367075048825
+  },
+  "layers.37.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.027313583986885236
+  },
+  "layers.37.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.03185558089125726
+  },
+  "layers.37.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.37.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.021105338056207068
+  },
+  "layers.37.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00012073050018220325
+  },
+  "layers.37.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.014645123103947243
+  },
+  "layers.37.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004843315477509657
+  },
+  "layers.38.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.022486017426311906
+  },
+  "layers.38.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0003184470139877083
+  },
+  "layers.38.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.011845721922137703
+  },
+  "layers.38.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.00680832301733542
+  },
+  "layers.38.linear_attn.A_log": {
+   "result": "changed",
+   "change": 1.47410801258135e-05
+  },
+  "layers.38.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0034553361476940226
+  },
+  "layers.38.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.38.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.03311790469146818
+  },
+  "layers.38.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.03620480325056489
+  },
+  "layers.38.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.016668983285335903
+  },
+  "layers.38.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.019189115137812022
+  },
+  "layers.38.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.38.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.012971316059006437
+  },
+  "layers.38.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.021817202339629548
+  },
+  "layers.38.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.02273040438676972
+  },
+  "layers.38.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.38.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.025719409698491808
+  },
+  "layers.38.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.02608599414709432
+  },
+  "layers.38.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.029205977128990257
+  },
+  "layers.38.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.38.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.017814185975871484
+  },
+  "layers.38.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00020257380454691404
+  },
+  "layers.38.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.014183032534610306
+  },
+  "layers.38.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.005201898636500866
+  },
+  "layers.39.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.026557207505536726
+  },
+  "layers.39.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0002718341475248304
+  },
+  "layers.39.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.01044584453954079
+  },
+  "layers.39.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0062193706122499436
+  },
+  "layers.39.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.024723333527841368
+  },
+  "layers.39.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.02273794516127077
+  },
+  "layers.39.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.39.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.02470198715742831
+  },
+  "layers.39.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.03712247577044004
+  },
+  "layers.39.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.02743232361313692
+  },
+  "layers.39.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.39.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.024566616242323806
+  },
+  "layers.39.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00018293822363038786
+  },
+  "layers.39.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.01627599990384992
+  },
+  "layers.39.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.005152881592939832
+  },
+  "layers.39.self_attn.indexer.index_qk_proj.weight": {
+   "result": "changed",
+   "change": 0.04999933359004473
+  },
+  "layers.39.self_attn.indexer.k_layernorm.weight": {
+   "result": "changed",
+   "change": 0.0030632799563380863
+  },
+  "layers.39.self_attn.indexer.q_layernorm.weight": {
+   "result": "changed",
+   "change": 0.004225360944604286
+  },
+  "layers.39.self_attn.k_norm.weight": {
+   "result": "changed",
+   "change": 0.00042759829520306003
+  },
+  "layers.39.self_attn.k_proj.weight": {
+   "result": "changed",
+   "change": 0.026182662592995815
+  },
+  "layers.39.self_attn.o_proj.weight": {
+   "result": "changed",
+   "change": 0.013968255946570791
+  },
+  "layers.39.self_attn.q_norm.weight": {
+   "result": "changed",
+   "change": 0.00038189856003970106
+  },
+  "layers.39.self_attn.q_proj.weight": {
+   "result": "changed",
+   "change": 0.017909345205883997
+  },
+  "layers.39.self_attn.v_proj.weight": {
+   "result": "changed",
+   "change": 0.010882750375835819
+  },
+  "layers.4.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.02080788636715257
+  },
+  "layers.4.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00012170874310144889
+  },
+  "layers.4.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.007109920856284032
+  },
+  "layers.4.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0040681672617401505
+  },
+  "layers.4.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.4.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0030167040149743974
+  },
+  "layers.4.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.4.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.018326668228767325
+  },
+  "layers.4.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.021929957457051646
+  },
+  "layers.4.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.010105738992707834
+  },
+  "layers.4.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.015723056931955366
+  },
+  "layers.4.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.4.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.01501662747569057
+  },
+  "layers.4.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.02507821002977312
+  },
+  "layers.4.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.022939623346301244
+  },
+  "layers.4.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.4.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.026154796934329465
+  },
+  "layers.4.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.041705474596667055
+  },
+  "layers.4.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.03193885818204118
+  },
+  "layers.4.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.4.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.018282829124798682
+  },
+  "layers.4.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00020740066229293455
+  },
+  "layers.4.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.009346596233670188
+  },
+  "layers.4.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004391381357085748
+  },
+  "layers.5.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.03601711932369566
+  },
+  "layers.5.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00026251273489814555
+  },
+  "layers.5.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.008438492597664838
+  },
+  "layers.5.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004399310156586774
+  },
+  "layers.5.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.5.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0038192175827479542
+  },
+  "layers.5.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.5.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.01919572365414109
+  },
+  "layers.5.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.024539295012641286
+  },
+  "layers.5.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.01204697610803585
+  },
+  "layers.5.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.013449829165524176
+  },
+  "layers.5.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.5.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.014073701789048603
+  },
+  "layers.5.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.02539548482998161
+  },
+  "layers.5.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.025045312384432264
+  },
+  "layers.5.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.5.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.024453943645567213
+  },
+  "layers.5.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.041928651368821616
+  },
+  "layers.5.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.0272919581592327
+  },
+  "layers.5.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.5.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.02380178445585468
+  },
+  "layers.5.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0003028760004066294
+  },
+  "layers.5.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.014649373621506333
+  },
+  "layers.5.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004455071603454294
+  },
+  "layers.6.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.015657324758316833
+  },
+  "layers.6.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00023074952312736492
+  },
+  "layers.6.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.00907666483926606
+  },
+  "layers.6.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.0038083878781908454
+  },
+  "layers.6.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.6.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.004083303402171728
+  },
+  "layers.6.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.6.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.01962109719130788
+  },
+  "layers.6.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.02033376984316959
+  },
+  "layers.6.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.011768606818727783
+  },
+  "layers.6.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.011314872326230517
+  },
+  "layers.6.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.6.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.014676946121158682
+  },
+  "layers.6.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.024937339167162814
+  },
+  "layers.6.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.023520677322175196
+  },
+  "layers.6.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.6.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.025577468482893793
+  },
+  "layers.6.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.030415227580986946
+  },
+  "layers.6.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.024445503944652794
+  },
+  "layers.6.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.6.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.02149923863231698
+  },
+  "layers.6.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00021308656108212222
+  },
+  "layers.6.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.011421240992723503
+  },
+  "layers.6.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004396688434542336
+  },
+  "layers.7.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.019221660333561597
+  },
+  "layers.7.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00012870968275329684
+  },
+  "layers.7.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.00968215321778067
+  },
+  "layers.7.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004270713076741538
+  },
+  "layers.7.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.026741627126073197
+  },
+  "layers.7.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.023486886235264254
+  },
+  "layers.7.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.7.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.023999739666706855
+  },
+  "layers.7.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.03205135599685687
+  },
+  "layers.7.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.024867069121839957
+  },
+  "layers.7.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.7.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.020876406087044493
+  },
+  "layers.7.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00021081070509232675
+  },
+  "layers.7.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.018230299555328032
+  },
+  "layers.7.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004702575465899936
+  },
+  "layers.7.self_attn.indexer.index_qk_proj.weight": {
+   "result": "changed",
+   "change": 0.053948665141806726
+  },
+  "layers.7.self_attn.indexer.k_layernorm.weight": {
+   "result": "changed",
+   "change": 0.003425828261958305
+  },
+  "layers.7.self_attn.indexer.q_layernorm.weight": {
+   "result": "changed",
+   "change": 0.004155332689641966
+  },
+  "layers.7.self_attn.k_norm.weight": {
+   "result": "changed",
+   "change": 0.00011561875855974895
+  },
+  "layers.7.self_attn.k_proj.weight": {
+   "result": "changed",
+   "change": 0.018582461572236288
+  },
+  "layers.7.self_attn.o_proj.weight": {
+   "result": "changed",
+   "change": 0.018410565623960297
+  },
+  "layers.7.self_attn.q_norm.weight": {
+   "result": "changed",
+   "change": 0.00018128287585184537
+  },
+  "layers.7.self_attn.q_proj.weight": {
+   "result": "changed",
+   "change": 0.015473142713585563
+  },
+  "layers.7.self_attn.v_proj.weight": {
+   "result": "changed",
+   "change": 0.02105053248311863
+  },
+  "layers.8.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.023542595450934806
+  },
+  "layers.8.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00023118207139089783
+  },
+  "layers.8.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.008534831877857498
+  },
+  "layers.8.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004267677009438903
+  },
+  "layers.8.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.8.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0036736752317267315
+  },
+  "layers.8.linear_attn.dt_bias": {
+   "result": "identical"
+  },
+  "layers.8.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.022582887091121006
+  },
+  "layers.8.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.025725431097562174
+  },
+  "layers.8.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.013222125661105826
+  },
+  "layers.8.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.013295014701206836
+  },
+  "layers.8.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.8.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.014300540070731836
+  },
+  "layers.8.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.026994757194207665
+  },
+  "layers.8.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.023282849910685927
+  },
+  "layers.8.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.8.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.023310070800536695
+  },
+  "layers.8.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.030158939465163178
+  },
+  "layers.8.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.025472165668066718
+  },
+  "layers.8.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.8.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.022641492993257285
+  },
+  "layers.8.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.00030078854304861613
+  },
+  "layers.8.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.01099476136415045
+  },
+  "layers.8.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004472461766070412
+  },
+  "layers.9.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.01987238797838294
+  },
+  "layers.9.attn_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0002683055687776334
+  },
+  "layers.9.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.009284983024550175
+  },
+  "layers.9.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004545994390715038
+  },
+  "layers.9.linear_attn.A_log": {
+   "result": "identical"
+  },
+  "layers.9.linear_attn.conv1d.weight": {
+   "result": "changed",
+   "change": 0.0036017729962730016
+  },
+  "layers.9.linear_attn.dt_bias": {
+   "result": "changed",
+   "change": 9.33121792698646e-06
+  },
+  "layers.9.linear_attn.in_proj_a.weight": {
+   "result": "changed",
+   "change": 0.022671970643389203
+  },
+  "layers.9.linear_attn.in_proj_b.weight": {
+   "result": "changed",
+   "change": 0.027144191611637877
+  },
+  "layers.9.linear_attn.in_proj_qkv.weight": {
+   "result": "changed",
+   "change": 0.011822940866855782
+  },
+  "layers.9.linear_attn.in_proj_z.weight": {
+   "result": "changed",
+   "change": 0.013641181110398352
+  },
+  "layers.9.linear_attn.norm.weight": {
+   "result": "identical"
+  },
+  "layers.9.linear_attn.out_proj.weight": {
+   "result": "changed",
+   "change": 0.01468593234314839
+  },
+  "layers.9.mlp.experts.down_proj": {
+   "result": "changed",
+   "change": 0.025392228663558124
+  },
+  "layers.9.mlp.experts.gate_up_proj": {
+   "result": "changed",
+   "change": 0.02393847155572972
+  },
+  "layers.9.mlp.gate.weight": {
+   "result": "identical"
+  },
+  "layers.9.mlp.shared_expert.down_proj.weight": {
+   "result": "changed",
+   "change": 0.02271626818947344
+  },
+  "layers.9.mlp.shared_expert.gate_proj.weight": {
+   "result": "changed",
+   "change": 0.029164055057254456
+  },
+  "layers.9.mlp.shared_expert.up_proj.weight": {
+   "result": "changed",
+   "change": 0.022344015664614882
+  },
+  "layers.9.mlp.shared_expert_gate.weight": {
+   "result": "identical"
+  },
+  "layers.9.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "changed",
+   "change": 0.017875753521135376
+  },
+  "layers.9.mlp_hyper_connection.hc_norm.weight": {
+   "result": "changed",
+   "change": 0.0003520388673872046
+  },
+  "layers.9.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "changed",
+   "change": 0.011857331573913369
+  },
+  "layers.9.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "changed",
+   "change": 0.004692957605040827
+  },
+  "visual.blocks.0.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.0.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.0.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.0.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.0.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.0.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.0.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.0.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.0.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.0.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.0.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.0.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.1.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.1.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.1.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.1.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.1.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.1.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.1.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.1.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.1.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.1.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.1.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.1.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.10.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.10.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.10.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.10.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.10.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.10.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.10.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.10.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.10.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.10.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.10.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.10.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.11.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.11.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.11.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.11.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.11.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.11.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.11.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.11.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.11.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.11.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.11.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.11.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.12.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.12.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.12.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.12.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.12.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.12.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.12.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.12.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.12.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.12.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.12.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.12.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.13.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.13.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.13.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.13.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.13.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.13.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.13.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.13.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.13.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.13.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.13.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.13.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.14.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.14.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.14.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.14.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.14.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.14.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.14.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.14.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.14.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.14.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.14.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.14.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.15.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.15.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.15.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.15.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.15.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.15.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.15.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.15.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.15.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.15.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.15.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.15.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.16.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.16.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.16.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.16.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.16.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.16.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.16.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.16.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.16.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.16.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.16.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.16.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.17.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.17.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.17.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.17.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.17.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.17.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.17.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.17.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.17.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.17.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.17.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.17.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.18.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.18.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.18.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.18.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.18.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.18.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.18.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.18.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.18.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.18.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.18.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.18.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.19.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.19.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.19.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.19.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.19.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.19.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.19.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.19.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.19.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.19.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.19.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.19.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.2.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.2.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.2.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.2.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.2.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.2.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.2.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.2.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.2.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.2.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.2.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.2.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.20.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.20.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.20.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.20.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.20.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.20.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.20.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.20.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.20.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.20.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.20.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.20.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.21.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.21.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.21.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.21.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.21.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.21.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.21.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.21.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.21.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.21.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.21.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.21.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.22.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.22.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.22.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.22.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.22.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.22.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.22.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.22.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.22.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.22.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.22.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.22.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.23.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.23.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.23.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.23.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.23.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.23.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.23.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.23.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.23.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.23.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.23.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.23.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.24.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.24.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.24.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.24.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.24.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.24.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.24.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.24.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.24.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.24.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.24.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.24.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.25.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.25.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.25.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.25.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.25.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.25.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.25.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.25.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.25.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.25.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.25.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.25.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.26.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.26.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.26.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.26.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.26.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.26.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.26.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.26.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.26.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.26.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.26.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.26.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.3.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.3.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.3.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.3.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.3.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.3.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.3.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.3.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.3.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.3.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.3.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.3.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.4.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.4.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.4.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.4.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.4.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.4.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.4.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.4.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.4.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.4.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.4.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.4.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.5.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.5.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.5.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.5.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.5.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.5.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.5.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.5.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.5.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.5.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.5.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.5.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.6.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.6.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.6.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.6.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.6.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.6.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.6.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.6.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.6.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.6.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.6.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.6.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.7.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.7.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.7.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.7.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.7.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.7.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.7.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.7.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.7.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.7.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.7.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.7.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.8.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.8.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.8.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.8.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.8.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.8.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.8.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.8.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.8.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.8.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.8.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.8.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.9.attn.proj.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.9.attn.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 2457600
+  },
+  "visual.blocks.9.attn.qkv.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.9.attn.qkv.weight": {
+   "result": "not proven",
+   "unread_bytes": 7766016
+  },
+  "visual.blocks.9.mlp.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.9.mlp.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.9.mlp.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.9.mlp.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 9719808
+  },
+  "visual.blocks.9.norm1.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.9.norm1.weight": {
+   "result": "identical"
+  },
+  "visual.blocks.9.norm2.bias": {
+   "result": "identical"
+  },
+  "visual.blocks.9.norm2.weight": {
+   "result": "identical"
+  },
+  "visual.merger.linear_fc1.bias": {
+   "result": "identical"
+  },
+  "visual.merger.linear_fc1.weight": {
+   "result": "not proven",
+   "unread_bytes": 42270720
+  },
+  "visual.merger.linear_fc2.bias": {
+   "result": "identical"
+  },
+  "visual.merger.linear_fc2.weight": {
+   "result": "not proven",
+   "unread_bytes": 18677760
+  },
+  "visual.merger.norm.bias": {
+   "result": "identical"
+  },
+  "visual.merger.norm.weight": {
+   "result": "identical"
+  },
+  "visual.patch_embed.proj.bias": {
+   "result": "identical"
+  },
+  "visual.patch_embed.proj.weight": {
+   "result": "not proven",
+   "unread_bytes": 3342336
+  },
+  "visual.pos_embed.weight": {
+   "result": "not proven",
+   "unread_bytes": 5111808
+  },
+  "mtp.fc_embedding.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.fc_hidden.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.hyper_connection_mixer.hc_norm.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": true
+  },
+  "mtp.hyper_connection_mixer.input_mix_weight_down.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.hyper_connection_mixer.input_mix_weight_up.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.layers.0.attn_hyper_connection.block_inject_weight.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": true
+  },
+  "mtp.layers.0.attn_hyper_connection.hc_norm.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": true
+  },
+  "mtp.layers.0.attn_hyper_connection.input_mix_weight_down.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.layers.0.attn_hyper_connection.input_mix_weight_up.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.layers.0.mlp.experts.down_proj": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.layers.0.mlp.experts.gate_up_proj": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.layers.0.mlp.gate.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": true
+  },
+  "mtp.layers.0.mlp.shared_expert.down_proj.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.layers.0.mlp.shared_expert.gate_proj.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.layers.0.mlp.shared_expert.up_proj.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.layers.0.mlp.shared_expert_gate.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": true
+  },
+  "mtp.layers.0.mlp_hyper_connection.block_inject_weight.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": true
+  },
+  "mtp.layers.0.mlp_hyper_connection.hc_norm.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": true
+  },
+  "mtp.layers.0.mlp_hyper_connection.input_mix_weight_down.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.layers.0.mlp_hyper_connection.input_mix_weight_up.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.layers.0.self_attn.indexer.index_qk_proj.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.layers.0.self_attn.indexer.k_layernorm.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": true
+  },
+  "mtp.layers.0.self_attn.indexer.q_layernorm.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": true
+  },
+  "mtp.layers.0.self_attn.k_norm.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": true
+  },
+  "mtp.layers.0.self_attn.k_proj.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.layers.0.self_attn.o_proj.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.layers.0.self_attn.q_norm.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": true
+  },
+  "mtp.layers.0.self_attn.q_proj.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.layers.0.self_attn.v_proj.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": false
+  },
+  "mtp.pre_fc_norm_embedding.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": true
+  },
+  "mtp.pre_fc_norm_hidden.weight": {
+   "result": "older base",
+   "version": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+   "date": "2026-12-03",
+   "proven": true
+  }
+ },
+ "only_in_base": [],
+ "only_in_tuned": [],
+ "unused_files": [],
+ "without_block_map": 0,
+ "other_files": {
+  "config.json": "same",
+  "generation_config.json": "same",
+  "tokenizer_config.json": "same"
+ },
+ "seconds": 73.0,
+ "bytes_read": 430746960,
+ "requests": 5342
+}

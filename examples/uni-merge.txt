@@ -1,0 +1,67 @@
+inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1  (9b5786bb)
+against its base Qwen/Qwen4-35B-A3B  (c93e56b8)
+
+807 of 1466 tensors changed, 389 are proven identical, 31 match an earlier version of the base, 239 showed no difference but were not read in full.
+
+CHANGED  (how much the numbers moved, relative to their size: the middle tensor, and the range over the places read)
+  lm_head                                                                                                               1 of 1    1.30%                      output: scores for the next word
+  embed_tokens                                                                                                          1 of 1    1.07%                      input: word table
+  hyper_connection_mixer.hc_norm                                                                                        1 of 1    <0.01%                     mixing between layers
+  hyper_connection_mixer.input_mix_weight_down                                                                          1 of 1    0.31%                      mixing between layers
+  hyper_connection_mixer.input_mix_weight_up                                                                            1 of 1    0.15%                      mixing between layers
+  attn_hyper_connection.block_inject_weight     layers 0-39                                                             40 of 40  2.05% (0.93% to 3.62%)     mixing between layers
+  attn_hyper_connection.hc_norm                 layers 0-39                                                             40 of 40  0.02% (<0.01% to 0.04%)    mixing between layers
+  attn_hyper_connection.input_mix_weight_down   layers 0-39                                                             40 of 40  1.07% (0.71% to 1.59%)     mixing between layers
+  attn_hyper_connection.input_mix_weight_up     layers 0-39                                                             40 of 40  0.53% (0.38% to 0.98%)     mixing between layers
+  linear_attn.convNd                            layers 0-2, 4-6, 8-10, 12-14, 16-18, 20-22, 24-26, 28-30, 32-34, 36-38  30 of 30  0.23% (0.16% to 0.50%)     linear attention: running memory
+  linear_attn.in_proj_a                         layers 0-2, 4-6, 8-10, 12-14, 16-18, 20-22, 24-26, 28-30, 32-34, 36-38  30 of 30  2.48% (1.81% to 4.36%)     linear attention: running memory
+  linear_attn.in_proj_b                         layers 0-2, 4-6, 8-10, 12-14, 16-18, 20-22, 24-26, 28-30, 32-34, 36-38  30 of 30  3.20% (2.03% to 5.84%)     linear attention: running memory
+  linear_attn.in_proj_qkv                       layers 0-2, 4-6, 8-10, 12-14, 16-18, 20-22, 24-26, 28-30, 32-34, 36-38  30 of 30  1.23% (0.98% to 1.68%)     linear attention: running memory
+  linear_attn.in_proj_z                         layers 0-2, 4-6, 8-10, 12-14, 16-18, 20-22, 24-26, 28-30, 32-34, 36-38  30 of 30  1.62% (1.13% to 2.30%)     linear attention: running memory
+  linear_attn.out_proj                          layers 0-2, 4-6, 8-10, 12-14, 16-18, 20-22, 24-26, 28-30, 32-34, 36-38  30 of 30  1.45% (1.19% to 2.09%)     linear attention: running memory
+  mlp.experts.down_proj                         layers 0-39                                                             40 of 40  2.57% (2.18% to 3.05%)     experts
+  mlp.experts.gate_up_proj                      layers 0-39                                                             40 of 40  2.45% (2.14% to 2.81%)     experts
+  mlp.shared_expert.down_proj                   layers 0-39                                                             40 of 40  2.58% (2.23% to 4.38%)     shared expert
+  mlp.shared_expert.gate_proj                   layers 0-39                                                             40 of 40  3.16% (2.47% to 4.68%)     shared expert
+  mlp.shared_expert.up_proj                     layers 0-39                                                             40 of 40  2.92% (2.23% to 4.46%)     shared expert
+  mlp_hyper_connection.block_inject_weight      layers 0-39                                                             40 of 40  2.06% (1.22% to 3.18%)     mixing between layers
+  mlp_hyper_connection.hc_norm                  layers 0-39                                                             40 of 40  0.02% (<0.01% to 0.06%)    mixing between layers
+  mlp_hyper_connection.input_mix_weight_down    layers 0-39                                                             40 of 40  1.62% (0.93% to 3.37%)     mixing between layers
+  mlp_hyper_connection.input_mix_weight_up      layers 0-39                                                             40 of 40  0.46% (0.38% to 0.60%)     mixing between layers
+  linear_attn.A_log                             layers 1, 18, 25, 28-29, 36, 38                                         7 of 30   <0.01% (<0.01% to <0.01%)  linear attention: running memory
+  ple.convNd                                    layer 1                                                                 1 of 1    2.12%                      n-gram table: reading
+  ple.key_proj                                  layer 1                                                                 1 of 1    1.88%                      n-gram table: reading
+  ple.norm_conv                                 layer 1                                                                 1 of 1    0.08%                      n-gram table: reading
+  ple.norm_key                                  layer 1                                                                 1 of 1    0.08%                      n-gram table: reading
+  ple.norm_query                                layer 1                                                                 1 of 1    0.08%                      n-gram table: reading
+  ple.value_proj                                layer 1                                                                 1 of 1    1.98%                      n-gram table: reading
+  self_attn.indexer.index_qk_proj               layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39                             10 of 10  5.77% (5.00% to 9.78%)     attention: search index
+  self_attn.indexer.k_layernorm                 layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39                             10 of 10  0.36% (0.31% to 0.73%)     attention: search index
+  self_attn.indexer.q_layernorm                 layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39                             10 of 10  0.35% (0.24% to 0.78%)     attention: search index
+  self_attn.k_norm                              layers 3, 7, 11, 15, 19, 23, 27, 35, 39                                 9 of 10   0.02% (<0.01% to 0.04%)    attention
+  self_attn.k_proj                              layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39                             10 of 10  2.13% (1.86% to 2.62%)     attention
+  self_attn.o_proj                              layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39                             10 of 10  1.39% (0.94% to 1.96%)     attention
+  self_attn.q_proj                              layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39                             10 of 10  1.59% (1.26% to 2.11%)     attention
+  self_attn.v_proj                              layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39                             10 of 10  1.45% (0.87% to 2.11%)     attention
+  linear_attn.dt_bias                           layers 9, 13                                                            2 of 30   <0.01% (<0.01% to <0.01%)  linear attention: running memory
+  self_attn.q_norm                              layers 3, 7, 19, 23, 27, 31, 35, 39                                     8 of 10   0.03% (0.02% to 0.06%)     attention
+
+SAME AS AN EARLIER VERSION OF THE BASE  (42b50dc5, 2026-12-03): the base was updated, this model was not
+  (18 of these were read only in part)
+  mtp.*    31 of 31    draft head: guesses words ahead
+
+NO DIFFERENCE IN WHAT WAS READ  (not a proof; --full reads the rest)
+  ple.ple_embedding.ngram_embedding.shard_N  layer 1      127 of 128    n-gram table
+  visual.vision.attn.proj                    layers 0-26  27 of 27      vision
+  visual.vision.attn.qkv                     layers 0-26  27 of 27      vision
+  visual.vision.mlp.linear_fcN               layers 0-26  54 of 54      vision
+  visual.merger.linear_fcN                                2 of 2        vision
+  visual.patch_embed.proj                                 1 of 1        vision
+  visual.pos_embed                                        1 of 1        vision
+
+SETTINGS
+  config.json             same
+  generation_config.json  same
+  tokenizer_config.json   same
+
+Read 431 MB in 73 s.

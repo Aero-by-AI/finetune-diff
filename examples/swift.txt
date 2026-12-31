@@ -1,0 +1,46 @@
+ukisai/Swift-Qwen4-35B-A3B  (1b5a2e9e)
+against its base Qwen/Qwen4-35B-A3B  (c93e56b8)
+
+130 of 1466 tensors changed, 870 are proven identical, 466 showed no difference but were not read in full.
+
+CHANGED  (how much the numbers moved, relative to their size: the middle tensor, and the range over the places read)
+  linear_attn.in_proj_qkv  layers 0-2, 4-6, 8-10, 12-14, 16-18, 20-22, 24-26, 28-30, 32-34, 36-38  30 of 30  0.12% (0.10% to 0.17%)  linear attention: running memory
+  linear_attn.in_proj_z    layers 0-2, 4-6, 8-10, 12-14, 16-18, 20-22, 24-26, 28-30, 32-34, 36-38  30 of 30  0.12% (0.10% to 0.17%)  linear attention: running memory
+  linear_attn.out_proj     layers 0-2, 4-6, 8-10, 12-14, 16-18, 20-22, 24-26, 28-30, 32-34, 36-38  30 of 30  0.10% (0.08% to 0.15%)  linear attention: running memory
+  self_attn.k_proj         layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39                             10 of 10  0.11% (0.10% to 0.14%)  attention
+  self_attn.o_proj         layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39                             10 of 10  0.09% (0.07% to 0.16%)  attention
+  self_attn.q_proj         layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39                             10 of 10  0.10% (0.08% to 0.13%)  attention
+  self_attn.v_proj         layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39                             10 of 10  0.10% (0.07% to 0.11%)  attention
+
+NO DIFFERENCE IN WHAT WAS READ  (not a proof; --full reads the rest)
+  lm_head                                                                                                       1 of 1      output: scores for the next word
+  embed_tokens                                                                                                  1 of 1      input: word table
+  hyper_connection_mixer.input_mix_weight_down                                                                  1 of 1      mixing between layers
+  hyper_connection_mixer.input_mix_weight_up                                                                    1 of 1      mixing between layers
+  attn_hyper_connection.input_mix_weight_down   layers 0-39                                                     40 of 40    mixing between layers
+  attn_hyper_connection.input_mix_weight_up     layers 0-39                                                     40 of 40    mixing between layers
+  mlp.experts.down_proj                         layers 0, 3, 5, 7, 10-15, 17, 19-21, 23, 25, 27-33, 35, 37, 39  26 of 40    experts
+  mlp.experts.gate_up_proj                      layers 0, 2, 4, 6, 8-9, 11-14, 16, 18, 20, 22, 24, 26-36, 38    27 of 40    experts
+  mlp.shared_expert.down_proj                   layers 0-39                                                     40 of 40    shared expert
+  mlp.shared_expert.gate_proj                   layers 0-39                                                     40 of 40    shared expert
+  mlp.shared_expert.up_proj                     layers 0-39                                                     40 of 40    shared expert
+  mlp_hyper_connection.input_mix_weight_up      layers 0-39                                                     40 of 40    mixing between layers
+  mlp_hyper_connection.input_mix_weight_down    layers 1-39                                                     39 of 40    mixing between layers
+  ple.key_proj                                  layer 1                                                         1 of 1      n-gram table: reading
+  ple.ple_embedding.ngram_embedding.shard_N     layer 1                                                         8 of 128    n-gram table
+  ple.value_proj                                layer 1                                                         1 of 1      n-gram table: reading
+  self_attn.indexer.index_qk_proj               layers 3, 7, 11, 15, 19, 23, 27, 31, 35, 39                     10 of 10    attention: search index
+  visual.vision.attn.qkv                        layers 0-26                                                     27 of 27    vision
+  visual.vision.mlp.linear_fcN                  layers 0-2, 7-10, 15-26                                         38 of 54    vision
+  visual.vision.attn.proj                       layers 2-9, 12-26                                               23 of 27    vision
+  visual.merger.linear_fcN                                                                                      2 of 2      vision
+  visual.patch_embed.proj                                                                                       1 of 1      vision
+  visual.pos_embed                                                                                              1 of 1      vision
+  mtp.*                                                                                                         18 of 31    draft head: guesses words ahead
+
+SETTINGS
+  config.json             same
+  generation_config.json  same
+  tokenizer_config.json   same
+
+Read 365 MB in 54 s.

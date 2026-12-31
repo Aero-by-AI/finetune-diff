@@ -1,0 +1,25 @@
+OpenUncensored/Qwen4-35B-A3B-Uncensored  (4bca3b99)
+against its base Qwen/Qwen4-35B-A3B  (c93e56b8)
+
+78 of 1466 tensors changed, 1352 are proven identical, 31 match an earlier version of the base, 5 showed no difference but were not read in full.
+
+CHANGED  (how much the numbers moved, relative to their size: the middle tensor, and the range over the places read)
+  linear_attn.out_proj         layers 8-10, 12-14, 16-18, 20-22, 24-26, 28-30, 32-33  20 of 30  5.02% (4.11% to 6.34%)  linear attention: running memory
+  mlp.experts.down_proj        layers 8-33                                            26 of 40  4.77% (4.50% to 5.39%)  experts
+  mlp.shared_expert.down_proj  layers 8-33                                            26 of 40  5.43% (4.41% to 6.28%)  shared expert
+  self_attn.o_proj             layers 11, 15, 19, 23, 27, 31                          6 of 10   4.47% (3.74% to 5.67%)  attention
+
+SAME AS AN EARLIER VERSION OF THE BASE  (42b50dc5, 2026-12-03): the base was updated, this model was not
+  mtp.*    31 of 31    draft head: guesses words ahead
+
+NO DIFFERENCE IN WHAT WAS READ  (not a proof; --full reads the rest)
+  mlp.experts.gate_up_proj  layers 11, 13, 21, 27, 33  5 of 40    experts
+
+SETTINGS
+  config.json             same
+  generation_config.json  same
+  tokenizer_config.json   same
+
+In the repository, but not used by its index: edit.safetensors
+
+Read 56 MB in 21 s.
