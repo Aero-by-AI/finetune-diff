@@ -805,12 +805,17 @@ def main(argv=None):
     parser.add_argument("--only", metavar="REGEX", help="compare only the tensors whose name matches")
     parser.add_argument("--full", action="store_true", help="read every byte in doubt; this can be many gigabytes")
     parser.add_argument("--json", metavar="FILE", help="also write the result, tensor by tensor")
+    parser.add_argument("--progress", action="store_true", help="print the progress as lines, for a program that calls this one")
     parser.add_argument("--version", action="version", version=VERSION)
     args = parser.parse_args(argv)
     live = sys.stderr.isatty()
 
     def say(text, passing=False):
-        if live or not passing:
+        if passing and args.progress:
+            n, total = map(int, re.findall(r"\d+", text))
+            if n % 20 and n < total:
+                return
+        if live or args.progress or not passing:
             print(("\r" + text.ljust(70)) if live else text, end="" if live and passing else "\n", file=sys.stderr, flush=True)
 
     try:

@@ -20,6 +20,8 @@ python finetune_diff.py ukisai/Swift-Qwen4-35B-A3B
 
 That model is 113.6 GB. The answer took 54 seconds and 365 MB: 130 attention tensors moved by about 0.1%, the router is proven identical, and no difference showed up in the experts, the word tables or the vision part.
 
+It is also a tab of [live-weights](https://github.com/Aero-by-AI/live-weights), called Fine-tune changes: one square per layer, colored by how much each part moved.
+
 ## What five comparisons said
 
 31 December 2026, home connection, no login. The full reports are in [`examples`](examples).
@@ -54,7 +56,7 @@ Hugging Face stores files as blocks cut by content, and shares a block between f
 Needs Python 3.10 or newer. `git` is optional and gives the history of the base.
 
 ```
-python finetune_diff.py MODEL [--base MODEL] [--only REGEX] [--full] [--json FILE]
+python finetune_diff.py MODEL [--base MODEL] [--only REGEX] [--full] [--json FILE] [--progress]
 ```
 
 - `MODEL` is `owner/model`, `owner/model@revision`, or the address of the page.
@@ -62,6 +64,7 @@ python finetune_diff.py MODEL [--base MODEL] [--only REGEX] [--full] [--json FIL
 - `--only 'layers\.3\.'`: only the tensors whose name matches.
 - `--full`: reads every byte in doubt. This can be many gigabytes; use it with `--only`.
 - `--json report.json`: the result tensor by tensor.
+- `--progress`: prints the progress as lines, for a program that calls this one.
 - LoRA adapters: lists the pieces the adapter touches, without measuring how strong it is.
 - Gated models: set `HF_TOKEN`. It is sent only to huggingface.co. Not tried with a gated model yet.
 
